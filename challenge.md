@@ -1,7 +1,10 @@
 # Product Interactions Coding Challenge
 
-Please create your own github repository from this blueprint. 
-Please take maximum 4 hours time to complete the challenge.
+Please create your own github repository from this blueprint.
+
+The challenge is aimed to take about 6 hours time to complete. Feel free to invest more time if you want to provide more insight, but documenting open points is totally fine. We'll follow it up with an interview where you can explain your perspectives.
+
+You are free to leverage Ai as much as you'd like to complete the challenge.
 
 ## Context
 
